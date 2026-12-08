@@ -1,0 +1,149 @@
+/**************/
+/* BASE RULES */
+/**************/
+a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+body,
+td,
+th,
+tr,
+p,
+a {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  font-display: auto;
+}
+
+strong {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  font-display: auto;
+}
+
+h2 {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 22px;
+  font-display: auto;
+  font-weight: normal;
+  padding: 0px;
+  margin: 0px;
+  display:inline;
+}
+
+h3 {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  font-display: auto;
+  padding: 0px;
+  margin: 0px;
+  display:inline;
+}
+
+h1 {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 32px;
+  font-weight: normal;
+  font-display: auto;
+  text-align: center;
+  padding: 0px;
+  margin-block-start: 14px;
+  margin-block-end: 14px;
+  margin-left: 0px;
+  margin-right: 0px;
+
+}
+
+.one {
+  width: 160px;
+  height: 160px;
+  position: relative;
+}
+
+.two {
+  width: 160px;
+  height: 160px;
+  position: absolute;
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
+}
+
+.fade {
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
+}
+
+span.highlight {
+  background-color: #ffffd0;
+}
+
+.award-context {
+  color: #000;
+}
+
+.publications-table tr {
+  background: linear-gradient(#e6e6e6, #e6e6e6) center top / 95% 1px no-repeat;
+}
+
+.news-table {
+  width: 95%;
+  margin: 0 auto;
+  border: 0;
+  border-top: 1px solid #e6e6e6;
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.news-table td {
+  padding: 8px 0;
+  border-bottom: 1px solid #e6e6e6;
+  vertical-align: top;
+  line-height: 1.35;
+}
+
+.news-table .news-date {
+  width: 64px;
+  white-space: nowrap;
+  padding-right: 16px;
+  text-align: right;
+  color: #555;
+  font-variant-numeric: tabular-nums;
+}
+
+.older-news > summary {
+  width: fit-content;
+  margin: 12px 2.5% 8px;
+  color: #1772d0;
+  cursor: pointer;
+}
+
+.older-news > summary:hover,
+.older-news > summary:focus {
+  color: #f09228;
+}
+
+.older-news > summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.news-show-less,
+.older-news[open] .news-show-more {
+  display: none;
+}
+
+.older-news[open] .news-show-less {
+  display: inline;
+}
