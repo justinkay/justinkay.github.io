@@ -96,6 +96,20 @@ span.highlight {
   background: linear-gradient(#e6e6e6, #e6e6e6) center top / 95% 1px no-repeat;
 }
 
+.publications-table h3 {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.publications-table p {
+  margin: 6px 0 0;
+}
+
+.publications-table .publication-summary {
+  margin-top: 12px;
+  margin-bottom: 14px;
+}
+
 .news-table {
   width: 95%;
   margin: 0 auto;
